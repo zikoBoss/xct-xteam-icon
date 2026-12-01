@@ -59,3 +59,4 @@ xct-xteam-icon.vercel.app/<icon_name>.png
 
 - xct zikoBoss
 - Kraka0.1-Dev (sorytokill-create)
+- xteam
