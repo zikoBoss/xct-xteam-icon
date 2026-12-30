@@ -54,6 +54,9 @@ xct-xteam-icon.vercel.app/<icon_name>.png
 
 - Quickdraw — earned 2026-11-27
 - YOLO — earned 2026-11-27
+- Pull Shark
+- Galaxy Brain
+- Starstruck
 
 ## Contributors
 
