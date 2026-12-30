@@ -60,6 +60,13 @@ ICON_BASE_URL=https://example.com/icons uvicorn app:app --reload
 من بعد، الـ API كتخدم محلياً على `http://127.0.0.1:8000` بنفس الطريقين:
 `/<icon_name>.png` و`/item/<item_id>.png`.
 
+## English summary
+
+Free Fire icon proxy API by the XCT team. Fetch an icon by name
+(`/<icon_name>.png`) or by numeric item id (`/item/<item_id>.png`); both
+return a PNG. `GET /` returns a small JSON status check. The upstream icon
+source stays hidden behind the `ICON_BASE_URL` environment variable.
+
 ## Achievements
 
 - Quickdraw — earned 2026-11-27
