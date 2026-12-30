@@ -50,6 +50,16 @@ xct-xteam-icon.vercel.app/<icon_name>.png
 - أسماء الأيقونات المسموحة: حروف، أرقام، `_` و `-` فقط
 - الصور الناجحة كتتكاشا 24 ساعة (`Cache-Control: public, max-age=86400`)؛ الأخطاء ما كتتكاشاش
 
+## التطوير المحلي
+
+```bash
+pip install -r requirements.txt
+ICON_BASE_URL=https://example.com/icons uvicorn app:app --reload
+```
+
+من بعد، الـ API كتخدم محلياً على `http://127.0.0.1:8000` بنفس الطريقين:
+`/<icon_name>.png` و`/item/<item_id>.png`.
+
 ## Achievements
 
 - Quickdraw — earned 2026-11-27
